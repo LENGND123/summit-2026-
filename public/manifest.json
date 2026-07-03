@@ -1,0 +1,17 @@
+{
+  "short_name": "ISS 2026",
+  "name": "International Sustainability Summit 2026",
+  "description": "Empowering Students, Schools and Educators to create innovative solutions for a sustainable tomorrow.",
+  "icons": [
+    {
+      "src": "eco_leaf_logo.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": "/index.html",
+  "background_color": "#01140f",
+  "theme_color": "#10b981",
+  "display": "standalone",
+  "orientation": "portrait-primary"
+}
