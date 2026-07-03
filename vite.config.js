@@ -17,6 +17,7 @@ function getLocalIP() {
 const localIP = getLocalIP();
 
 export default defineConfig({
+  base: '/Summit-2026/',
   server: {
     host: true,
     allowedHosts: true,
