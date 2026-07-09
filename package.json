@@ -6,7 +6,9 @@
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "start": "node scripts/start-services.js",
+    "stop": "node scripts/stop-services.js"
   },
   "devDependencies": {
     "localtunnel": "^2.0.2",
